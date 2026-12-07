@@ -1,0 +1,336 @@
+{
+  "generated": "2026-12-07T09:13:57Z",
+  "curr": "2026-12",
+  "prev": "2026-11",
+  "summary": {
+    "bugs": {
+      "title": "SLINGSHOT BUGS (EXCL. CRASH REPORTS)",
+      "total_open": 77,
+      "note": "label:Slingshot -label:\"Crash Report\" \u00b7 Reveal private repo",
+      "curr_added": 0,
+      "curr_closed": 1,
+      "curr_delta": -1,
+      "prev_added": 1,
+      "prev_closed": 2,
+      "prev_delta": -1,
+      "curr_added_refs": {
+        "total": 0,
+        "issues": [],
+        "search_url": "https://github.com/Infragistics-BusinessTools/Reveal/issues?q=is%3Aissue+type%3ABug+label%3ASlingshot+-label%3A%22Crash+Report%22+created%3A2026-12-01..2026-12-31"
+      },
+      "curr_closed_refs": {
+        "total": 1,
+        "issues": [
+          {
+            "number": 4861,
+            "title": "Image dashboard: replacing the data source with a large image before saving throws 'Cannot read properties of null (reading width)'",
+            "url": "https://github.com/Infragistics-BusinessTools/Reveal/issues/4861"
+          }
+        ],
+        "search_url": "https://github.com/Infragistics-BusinessTools/Reveal/issues?q=is%3Aissue+type%3ABug+label%3ASlingshot+-label%3A%22Crash+Report%22+closed%3A2026-12-01..2026-12-31"
+      },
+      "always_show_headline": false
+    },
+    "crash_reports": {
+      "title": "SLINGSHOT CRASH REPORTS",
+      "total_open": 7,
+      "note": "label:\"Crash Report\" \u00b7 Reveal private repo",
+      "curr_added": 0,
+      "curr_closed": 0,
+      "curr_delta": 0,
+      "prev_added": 0,
+      "prev_closed": 1,
+      "prev_delta": -1,
+      "curr_added_refs": {
+        "total": 0,
+        "issues": [],
+        "search_url": "https://github.com/Infragistics-BusinessTools/Reveal/issues?q=is%3Aissue+type%3ABug+label%3A%22Crash+Report%22+created%3A2026-12-01..2026-12-31"
+      },
+      "curr_closed_refs": {
+        "total": 0,
+        "issues": [],
+        "search_url": "https://github.com/Infragistics-BusinessTools/Reveal/issues?q=is%3Aissue+type%3ABug+label%3A%22Crash+Report%22+closed%3A2026-12-01..2026-12-31"
+      },
+      "always_show_headline": false
+    },
+    "all_slingshot": {
+      "title": "ALL OPEN SLINGSHOT ISSUES",
+      "total_open": 97,
+      "note": "label:Slingshot \u00b7 all types (bugs, crash reports, features\u2026)",
+      "curr_added": 0,
+      "curr_closed": 1,
+      "curr_delta": -1,
+      "prev_added": 1,
+      "prev_closed": 3,
+      "prev_delta": -2,
+      "curr_added_refs": {
+        "total": 0,
+        "issues": [],
+        "search_url": "https://github.com/Infragistics-BusinessTools/Reveal/issues?q=is%3Aissue+label%3ASlingshot+created%3A2026-12-01..2026-12-31"
+      },
+      "curr_closed_refs": {
+        "total": 1,
+        "issues": [
+          {
+            "number": 4861,
+            "title": "Image dashboard: replacing the data source with a large image before saving throws 'Cannot read properties of null (reading width)'",
+            "url": "https://github.com/Infragistics-BusinessTools/Reveal/issues/4861"
+          }
+        ],
+        "search_url": "https://github.com/Infragistics-BusinessTools/Reveal/issues?q=is%3Aissue+label%3ASlingshot+closed%3A2026-12-01..2026-12-31"
+      },
+      "always_show_headline": false
+    },
+    "all_private_bugs": {
+      "title": "ALL NEW BUGS \u00b7 REVEAL (PRIVATE)",
+      "total_open": 1,
+      "note": "type:Bug \u00b7 all labels \u00b7 new this month vs prev month",
+      "curr_added": 1,
+      "curr_closed": 7,
+      "curr_delta": -6,
+      "prev_added": 59,
+      "prev_closed": 33,
+      "prev_delta": 26,
+      "curr_added_refs": {
+        "total": 1,
+        "issues": [
+          {
+            "number": 4967,
+            "title": "Web: a RevealView removed while its dashboard is still loading stays in memory",
+            "url": "https://github.com/Infragistics-BusinessTools/Reveal/issues/4967"
+          }
+        ],
+        "search_url": "https://github.com/Infragistics-BusinessTools/Reveal/issues?q=is%3Aissue+type%3ABug+created%3A2026-12-01..2026-12-31"
+      },
+      "curr_closed_refs": {
+        "total": 7,
+        "issues": [
+          {
+            "number": 3546,
+            "title": "[BUG]:id duplication in DOM for widgets",
+            "url": "https://github.com/Infragistics-BusinessTools/Reveal/issues/3546"
+          },
+          {
+            "number": 4861,
+            "title": "Image dashboard: replacing the data source with a large image before saving throws 'Cannot read properties of null (reading width)'",
+            "url": "https://github.com/Infragistics-BusinessTools/Reveal/issues/4861"
+          },
+          {
+            "number": 4897,
+            "title": "Header buttons are not reachable with the keyboard after a RevealView shows another dashboard",
+            "url": "https://github.com/Infragistics-BusinessTools/Reveal/issues/4897"
+          },
+          {
+            "number": 4752,
+            "title": "Node SDK: several processes can take an abandoned Chromium installation lock at the same time",
+            "url": "https://github.com/Infragistics-BusinessTools/Reveal/issues/4752"
+          },
+          {
+            "number": 2969,
+            "title": "Localize CPMK abbreviation in the entire platform",
+            "url": "https://github.com/Infragistics-BusinessTools/Reveal/issues/2969"
+          },
+          {
+            "number": 4493,
+            "title": "SQLite: WEEKNUM is null, strftime('%V') needs a newer SQLite on both drivers",
+            "url": "https://github.com/Infragistics-BusinessTools/Reveal/issues/4493"
+          },
+          {
+            "number": 2988,
+            "title": "Custom Visualization icon container is not sized correctly",
+            "url": "https://github.com/Infragistics-BusinessTools/Reveal/issues/2988"
+          }
+        ],
+        "search_url": "https://github.com/Infragistics-BusinessTools/Reveal/issues?q=is%3Aissue+type%3ABug+closed%3A2026-12-01..2026-12-31"
+      },
+      "always_show_headline": true
+    },
+    "crash_by_platform": [
+      {
+        "label": "Web",
+        "count": 0
+      },
+      {
+        "label": "WPF",
+        "count": 1
+      },
+      {
+        "label": "MacOS",
+        "count": 4
+      },
+      {
+        "label": "iOS",
+        "count": 2
+      },
+      {
+        "label": "Android",
+        "count": 0
+      }
+    ]
+  },
+  "sections": [
+    {
+      "title": "Reveal SDK (Public) \u2014 Bugs & Features",
+      "url": "https://github.com/RevealBi/Reveal.Sdk/issues",
+      "open_count": 191,
+      "open_count_label": "open issues as of 2026-12-31",
+      "open_bug_count": 27,
+      "live_open_count": 191,
+      "live_open_bug_count": 27,
+      "metrics": [
+        {
+          "label": "New bugs",
+          "current": 0,
+          "previous": 8,
+          "delta": -8,
+          "current_refs": {
+            "total": 0,
+            "issues": [],
+            "search_url": "https://github.com/RevealBi/Reveal.Sdk/issues?q=is%3Aissue+type%3ABug+created%3A2026-12-01..2026-12-31"
+          }
+        },
+        {
+          "label": "Closed bugs",
+          "current": 2,
+          "previous": 9,
+          "delta": -7,
+          "current_refs": {
+            "total": 2,
+            "issues": [
+              {
+                "number": 658,
+                "title": "[BUG]:id duplication in DOM for widgets",
+                "url": "https://github.com/RevealBi/Reveal.Sdk/issues/658"
+              },
+              {
+                "number": 615,
+                "title": "[BUG]: Custom Visualization icons overlap with left-side editor panel",
+                "url": "https://github.com/RevealBi/Reveal.Sdk/issues/615"
+              }
+            ],
+            "search_url": "https://github.com/RevealBi/Reveal.Sdk/issues?q=is%3Aissue+type%3ABug+closed%3A2026-12-01..2026-12-31"
+          }
+        },
+        {
+          "label": "New feature requests",
+          "current": 1,
+          "previous": 1,
+          "delta": 0,
+          "current_refs": {}
+        },
+        {
+          "label": "Closed feature requests",
+          "current": 1,
+          "previous": 5,
+          "delta": -4,
+          "current_refs": {}
+        }
+      ],
+      "subsections": []
+    },
+    {
+      "title": "Reveal (Private) \u2014 Slingshot & Crash Reports",
+      "url": "https://github.com/Infragistics-BusinessTools/Reveal/issues",
+      "open_count": 908,
+      "open_count_label": "open issues as of 2026-12-31",
+      "open_bug_count": 449,
+      "live_open_count": 908,
+      "live_open_bug_count": 449,
+      "metrics": [
+        {
+          "label": "All new bugs (any label)",
+          "current": 1,
+          "previous": 59,
+          "delta": -58,
+          "current_refs": {}
+        },
+        {
+          "label": "New Crash Reports",
+          "current": 0,
+          "previous": 0,
+          "delta": 0,
+          "current_refs": {}
+        },
+        {
+          "label": "New Slingshot Bugs",
+          "current": 0,
+          "previous": 1,
+          "delta": -1,
+          "current_refs": {}
+        }
+      ],
+      "subsections": [
+        {
+          "title": "Crash Reports by platform",
+          "metrics": [
+            {
+              "label": "Web",
+              "current": 0,
+              "previous": 0,
+              "delta": 0
+            },
+            {
+              "label": "WPF",
+              "current": 0,
+              "previous": 0,
+              "delta": 0
+            },
+            {
+              "label": "MacOS",
+              "current": 0,
+              "previous": 0,
+              "delta": 0
+            },
+            {
+              "label": "iOS",
+              "current": 0,
+              "previous": 0,
+              "delta": 0
+            },
+            {
+              "label": "Android",
+              "current": 0,
+              "previous": 0,
+              "delta": 0
+            }
+          ]
+        },
+        {
+          "title": "Slingshot Bugs by platform",
+          "metrics": [
+            {
+              "label": "Web",
+              "current": 0,
+              "previous": 1,
+              "delta": -1
+            },
+            {
+              "label": "WPF",
+              "current": 0,
+              "previous": 0,
+              "delta": 0
+            },
+            {
+              "label": "MacOS",
+              "current": 0,
+              "previous": 0,
+              "delta": 0
+            },
+            {
+              "label": "iOS",
+              "current": 0,
+              "previous": 0,
+              "delta": 0
+            },
+            {
+              "label": "Android",
+              "current": 0,
+              "previous": 0,
+              "delta": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
