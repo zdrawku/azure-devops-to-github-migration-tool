@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T15:02:43Z",
+  "generated": "2026-12-21T06:39:32Z",
   "curr": "2026-12",
   "prev": "2026-11",
   "summary": {
@@ -103,102 +103,102 @@
     },
     "all_private_bugs": {
       "title": "ALL NEW BUGS \u00b7 REVEAL (PRIVATE)",
-      "total_open": 17,
+      "total_open": 24,
       "note": "type:Bug \u00b7 all labels \u00b7 new this month vs prev month",
-      "curr_added": 17,
-      "curr_closed": 29,
-      "curr_delta": -12,
+      "curr_added": 24,
+      "curr_closed": 37,
+      "curr_delta": -13,
       "prev_added": 59,
       "prev_closed": 33,
       "prev_delta": 26,
       "curr_added_refs": {
-        "total": 17,
+        "total": 24,
         "issues": [
+          {
+            "number": 5087,
+            "title": "Custom visualization URL can run script in the export browser (CVE-2026-143945 exposure)",
+            "url": "https://github.com/Infragistics-BusinessTools/Reveal/issues/5087"
+          },
+          {
+            "number": 5069,
+            "title": "Loading an old-format dashboard never ends when its date row is at a level the hierarchy migration cannot walk from",
+            "url": "https://github.com/Infragistics-BusinessTools/Reveal/issues/5069"
+          },
+          {
+            "number": 5067,
+            "title": "Drilling down into an hour or a minute of a date hierarchy returns the wrong rows",
+            "url": "https://github.com/Infragistics-BusinessTools/Reveal/issues/5067"
+          },
+          {
+            "number": 5066,
+            "title": "Pivot totals stay empty for XMLA pretender providers with non-aggregatable measures (Slingshot as Data Source)",
+            "url": "https://github.com/Infragistics-BusinessTools/Reveal/issues/5066"
+          },
+          {
+            "number": 5056,
+            "title": "Engine2: the JSON editor's preview stays empty, so its Create Table button stays disabled",
+            "url": "https://github.com/Infragistics-BusinessTools/Reveal/issues/5056"
+          },
+          {
+            "number": 5052,
+            "title": "Web SDK: undoing the deletion of a dashboard filter puts it in the wrong place in dashboard.filters",
+            "url": "https://github.com/Infragistics-BusinessTools/Reveal/issues/5052"
+          },
+          {
+            "number": 5042,
+            "title": "E2E: DataGridImageColumnTests time out after 120 s waiting for network idle",
+            "url": "https://github.com/Infragistics-BusinessTools/Reveal/issues/5042"
+          },
           {
             "number": 5039,
             "title": "On connectors without boolean values, a condition under IS NULL fails, and a projected one loses its NULL",
             "url": "https://github.com/Infragistics-BusinessTools/Reveal/issues/5039"
-          },
-          {
-            "number": 5013,
-            "title": "Date plus a fraction of a day drops the fraction or fails on most connectors",
-            "url": "https://github.com/Infragistics-BusinessTools/Reveal/issues/5013"
-          },
-          {
-            "number": 5011,
-            "title": "Java backend: grid Excel/CSV export ignores the on-screen sort",
-            "url": "https://github.com/Infragistics-BusinessTools/Reveal/issues/5011"
-          },
-          {
-            "number": 5009,
-            "title": "A client-side parameter binding overrides the parameter values set by IRVDataSourceProvider, including custom query parameters",
-            "url": "https://github.com/Infragistics-BusinessTools/Reveal/issues/5009"
-          },
-          {
-            "number": 5008,
-            "title": "Databricks: DATEDIFF with an unsupported lapse sends the lapse's SQL to the database instead of failing with the invalid lapse error",
-            "url": "https://github.com/Infragistics-BusinessTools/Reveal/issues/5008"
-          },
-          {
-            "number": 5007,
-            "title": "Azure Cosmos DB: DATEDIFF and date minus date count day and hour boundaries instead of elapsed time, and date minus date drops the fraction",
-            "url": "https://github.com/Infragistics-BusinessTools/Reveal/issues/5007"
-          },
-          {
-            "number": 5006,
-            "title": "Elasticsearch: ISEMPTY of a number is NULL instead of false, so not(isempty(...)) is never true",
-            "url": "https://github.com/Infragistics-BusinessTools/Reveal/issues/5006"
-          },
-          {
-            "number": 5002,
-            "title": "Excel/CSV export ignores the Data Grid sort in the web SDK",
-            "url": "https://github.com/Infragistics-BusinessTools/Reveal/issues/5002"
           }
         ],
         "search_url": "https://github.com/Infragistics-BusinessTools/Reveal/issues?q=is%3Aissue+type%3ABug+created%3A2026-12-01..2026-12-31"
       },
       "curr_closed_refs": {
-        "total": 29,
+        "total": 37,
         "issues": [
           {
-            "number": 4767,
-            "title": "[SharePlus] Adding photos from photo albums as an attachment crashes SharePlus",
-            "url": "https://github.com/Infragistics-BusinessTools/Reveal/issues/4767"
+            "number": 2475,
+            "title": "Category token replacement - Multiple links can break replacement of category token",
+            "url": "https://github.com/Infragistics-BusinessTools/Reveal/issues/2475"
           },
           {
-            "number": 4766,
-            "title": "[SharePlus] Managed metadata columns are not saving values correctly",
-            "url": "https://github.com/Infragistics-BusinessTools/Reveal/issues/4766"
+            "number": 5066,
+            "title": "Pivot totals stay empty for XMLA pretender providers with non-aggregatable measures (Slingshot as Data Source)",
+            "url": "https://github.com/Infragistics-BusinessTools/Reveal/issues/5066"
           },
           {
-            "number": 1019,
-            "title": "\"Database is not open\" error on web resources when switching users on WPF",
-            "url": "https://github.com/Infragistics-BusinessTools/Reveal/issues/1019"
+            "number": 4778,
+            "title": "Arithmetic and AND on some function results are computed in the wrong order: DATEDIFF, LOG, MILLISECOND, RAND, ISEMPTY on several connectors",
+            "url": "https://github.com/Infragistics-BusinessTools/Reveal/issues/4778"
           },
           {
-            "number": 4877,
-            "title": "A removed RevealView stays in memory through CPFocusManager._pagingView",
-            "url": "https://github.com/Infragistics-BusinessTools/Reveal/issues/4877"
+            "number": 2581,
+            "title": "Crash on iOS when saving a dashboard after changing the visualization type",
+            "url": "https://github.com/Infragistics-BusinessTools/Reveal/issues/2581"
           },
           {
-            "number": 3614,
-            "title": "Keyboard Navigation gets stuck for Grid/Pivot/Sparkline",
-            "url": "https://github.com/Infragistics-BusinessTools/Reveal/issues/3614"
+            "number": 4329,
+            "title": "New DataGrid: sorting in view mode dereferences null data in UpdateDataForClientSort",
+            "url": "https://github.com/Infragistics-BusinessTools/Reveal/issues/4329"
           },
           {
-            "number": 5009,
-            "title": "A client-side parameter binding overrides the parameter values set by IRVDataSourceProvider, including custom query parameters",
-            "url": "https://github.com/Infragistics-BusinessTools/Reveal/issues/5009"
+            "number": 4139,
+            "title": "Incorrect Grouping When Data Is Unsorted and the Field Name Contains Dots",
+            "url": "https://github.com/Infragistics-BusinessTools/Reveal/issues/4139"
           },
           {
-            "number": 5011,
-            "title": "Java backend: grid Excel/CSV export ignores the on-screen sort",
-            "url": "https://github.com/Infragistics-BusinessTools/Reveal/issues/5011"
+            "number": 5042,
+            "title": "E2E: DataGridImageColumnTests time out after 120 s waiting for network idle",
+            "url": "https://github.com/Infragistics-BusinessTools/Reveal/issues/5042"
           },
           {
-            "number": 3022,
-            "title": "Pie Chart \"Others\" color is same as first item and cannot be assigned via _onVisualizationSeriesColorAssigning",
-            "url": "https://github.com/Infragistics-BusinessTools/Reveal/issues/3022"
+            "number": 4430,
+            "title": "Conditional Formatting Evaluates Incorrect Rounded Values for Percentage Fields",
+            "url": "https://github.com/Infragistics-BusinessTools/Reveal/issues/4430"
           }
         ],
         "search_url": "https://github.com/Infragistics-BusinessTools/Reveal/issues?q=is%3Aissue+type%3ABug+closed%3A2026-12-01..2026-12-31"
@@ -232,11 +232,11 @@
     {
       "title": "Reveal SDK (Public) \u2014 Bugs & Features",
       "url": "https://github.com/RevealBi/Reveal.Sdk/issues",
-      "open_count": 182,
+      "open_count": 181,
       "open_count_label": "open issues as of 2026-12-31",
-      "open_bug_count": 17,
-      "live_open_count": 182,
-      "live_open_bug_count": 17,
+      "open_bug_count": 16,
+      "live_open_count": 181,
+      "live_open_bug_count": 16,
       "metrics": [
         {
           "label": "New bugs",
@@ -251,12 +251,17 @@
         },
         {
           "label": "Closed bugs",
-          "current": 12,
+          "current": 13,
           "previous": 9,
-          "delta": 3,
+          "delta": 4,
           "current_refs": {
-            "total": 12,
+            "total": 13,
             "issues": [
+              {
+                "number": 739,
+                "title": "Conditional Formatting Evaluates Incorrect Rounded Values for Percentage Fields",
+                "url": "https://github.com/RevealBi/Reveal.Sdk/issues/739"
+              },
               {
                 "number": 748,
                 "title": "[BUG] refreshDashboardData() changes dashboard filter DOM order when a date filter comes first",
@@ -281,11 +286,6 @@
                 "number": 651,
                 "title": "[BUG]: Unable to sort columns in some report visualizations",
                 "url": "https://github.com/RevealBi/Reveal.Sdk/issues/651"
-              },
-              {
-                "number": 509,
-                "title": "[BUG]: Add Visualization Filter button is still enabled even after all the filters are added",
-                "url": "https://github.com/RevealBi/Reveal.Sdk/issues/509"
               }
             ],
             "search_url": "https://github.com/RevealBi/Reveal.Sdk/issues?q=is%3Aissue+type%3ABug+closed%3A2026-12-01..2026-12-31"
@@ -300,9 +300,9 @@
         },
         {
           "label": "Closed feature requests",
-          "current": 1,
+          "current": 2,
           "previous": 5,
-          "delta": -4,
+          "delta": -3,
           "current_refs": {}
         }
       ],
@@ -311,17 +311,17 @@
     {
       "title": "Reveal (Private) \u2014 Slingshot & Crash Reports",
       "url": "https://github.com/Infragistics-BusinessTools/Reveal/issues",
-      "open_count": 909,
+      "open_count": 928,
       "open_count_label": "open issues as of 2026-12-31",
-      "open_bug_count": 443,
-      "live_open_count": 909,
-      "live_open_bug_count": 443,
+      "open_bug_count": 442,
+      "live_open_count": 928,
+      "live_open_bug_count": 442,
       "metrics": [
         {
           "label": "All new bugs (any label)",
-          "current": 17,
+          "current": 24,
           "previous": 59,
-          "delta": -42,
+          "delta": -35,
           "current_refs": {}
         },
         {
